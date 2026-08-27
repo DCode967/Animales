@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0D542B;
+    color: #f2fdf5;
+}
+
+/* ENCABEZADO */
+.header {
+    text-align: center;
+    background-color: #2AA63E;
+    width: 100%;
+    padding: 10px 25px 25px;
+    border-bottom: 2px solid #F0FDF4;
+    margin-bottom: 35px;
+}
+
+.header h1 {
+    margin-bottom: 20px;
+}
+
+/* IMAGEN DEL MAPACHE */
+.img-logo {
+    width: 150px;
+    height: 126px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+/* MENÚ */
+nav ul {
+    list-style: none;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #0D542B;
+}
+
+/* ARTÍCULO */
+.pepe {
+    background-color: #44bf69;
+    border-radius: 15px;
+    border-left: #2AA63E solid 15px;
+    border-top: #2AA63E solid 15px;
+    width: 50%;
+    padding: 20px;
+    margin-left: 23px;
+}
+
+p {
+    font-size: 20px;
+}
+
+/* IMAGEN GRANDE */
+.imagen-animal {
+    width: 45%;
+    height: auto;
+    float: right;
+    border-radius: 15px;
+    border-left: #2AA63E solid 15px;
+    border-top: #2AA63E solid 15px;
+    margin: 12px;
+}
+
+/* CLASIFICACIÓN */
+.clas {
+    margin: 40px 2%;
+    clear: both;
+}
+
+.clas h3 {
+    margin-bottom: 20px;
+}
+
+
+/*HERBÍVOROS*/
+ .herbívoros {
+    background-image: url(./assest/img/elefante.jpg);
+    background-color: #44bf69;
+    border-radius: 15px;
+    border-left: #2AA63E solid 15px;
+    border-top: #2AA63E solid 15px;
+    width: 90%;
+    padding: 20px;
+    margin-left: 23px;
+ }
+
+ .tabla-her {
+    
+    border-color: black solid 2px;
+ }
+
+ .tabla-her {
+    width: 90%;
+    margin: 40px auto;
+    background-color: #44bf69;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    overflow-x: auto;
+}
+
+.tabla-her table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #f2fdf5;
+    color: #0D542B;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.tabla-her th {
+    background-color: #2AA63E;
+    color: white;
+    padding: 15px;
+    font-size: 18px;
+    text-align: center;
+}
+
+.tabla-her td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #b5d9be;
+}
+
+.tabla-her tr:hover {
+    background-color: #83b791;
+    transition: 0.2s;
+}
+
+
+/*CARNÍVOROS*/
+.carn {
+    background-image: url(./assest/img/tigre.jpg);
+    background-color: #44bf69;
+    border-radius: 15px;
+    border-left: #2AA63E solid 15px;
+    border-top: #2AA63E solid 15px;
+    width: 90%;
+    padding: 20px;
+    margin-left: 23px;
+    margin-top: 23px;
+}
+
+.tabla-carn {
+    width: 90%;
+    margin: 40px auto;
+    background-color: #3b5f3b;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    overflow-x: auto;
+}
+
+.tabla-carn table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #f2fdf5;
+    color: #183d20;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.tabla-carn th {
+    background-color: #1f6b35;
+    color: white;
+    padding: 15px;
+    font-size: 18px;
+    text-align: center;
+}
+
+.tabla-carn td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #b5d9be;
+}
+
+
+
+.tabla-carn tr:hover {
+    background-color: #b7d8b9;
+    transition: 0.2s;
+}
+
+
+footer {
+    background-color: #083d20;
+    color: #f2fdf5;
+    padding: 25px 10%;
+    margin-top: 80px;
+    text-align: center;
+    border-top: 3px solid #2AA63E;
+}
+
+
+
+.div-foot {
+max-width: 800px;
+    margin: 0 auto;
+    font-size: 17px;
+    line-height: 1.6;
+
+}
+    
+
+    </style>
+</head>
+
+    
+<header class="header">
+
+    <h1>Los Animales</h1>
+
+    <img src="./assest/img/mapache.jpg" alt="Mapache" class="img-logo">
+
+    <nav>
+        <ul>
+            <li><a href="#clasificacion">Clasificación</a></li>
+            <li><a href="#hervivoros">Herbívoros</a></li>
+            <li><a href="#carnivoros">Carnívoros</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<body>
+
+    <article class="pepe">
+        <p>
+            Los animales o metazoos son los seres vivos que integran el reino animal (Animalia).
+            Se trata de uno de los cinco reinos de la naturaleza, junto con el reino vegetal,
+            el reino fungi, el reino protista y el reino monera.
+        </p>
+    </article>
+
+    <div>
+        <img class="imagen-animal" src="./assest/img/animales.jpg" alt="Animales">
+    </div>
+
+    <br><br><br>
+
+    <div id="clasificacion" class="clas">
+        <h3>Clasificación de los Animales</h3>
+
+        <p>
+            Los Animales se clasifican en dos grupos principales: Los vertebrados y los
+            invertebrados. Como indica su nombre, un animal es Vertebrado o Invertebrado
+            dependiendo de la presencia de un esqueleto en su cuerpo.
+            Dentro de estos dos grandes grupos tenemos dos grupos igual de importantes y
+            grandes, que representan el tipo de alimentación de los animales:
+            <strong>Los Herbívoros y Los Carnívoros.</strong>
+        </p>
+    </div>
+
+    <div id="hervivoros" class="herbívoros">🌿
+        <h2>Herbívoros</h2>
+
+        <p>
+            Los animales herbívoros son aquellos que se alimentan principal o exclusivamente de plantas, hierbas, frutos, hojas y otros materia vegetal.
+
+            Acontinuacion una tabla con algunos animales herbívoros:
+
+
+            <div>
+                <table class="tabla-her" border>
+                <tr>
+                    <th>
+                        ANIMAL
+                    </th>
+                    <th>
+                        HABITAD
+                    </th>
+                    <th>
+                        ALIMENTACIÓN
+                    </th>
+                    <th>
+                        TAMAÑO
+                    </th>
+                </tr>
+
+                <tr>
+                    <td>
+                        Vaca🐄
+                    </td>
+                    <td>
+                        Praderas
+                    </td>
+                    <td>
+                        Pasto y Hierbas
+                    </td>
+                    <td>
+                        Grande
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        Elefante🐘
+                    </td>
+                    <td>
+                        Sabanas y Bosques
+                    </td>
+                    <td>
+                        Hierbas, Hojas y Frutos
+                    </td>
+                    <td>
+                        Enorme
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        Panda🐼
+                    </td>
+                    <td>
+                        Bosques de China
+                    </td>
+                    <td>
+                        Bambú
+                    </td>
+                    <td>
+                        Mediano
+                    </td>
+                </tr>
+            </table>
+            </div>
+            
+        </p>
+    </div>
+
+    <div id="carnivoros" class="carn">🥩
+        <h2>
+            Carnívoros
+        </h2>
+
+        <p>
+            Los animales carnívoros son aquellos cuya dieta se compone principalmente de materia orgánica de otros animales.
+
+            
+
+            Esta característica se encuentra en diversos grupos dentro del reino animal (mamíferos, aves, reptiles, peces e invertebrados). Algunas especies se dedican a perseguir y cazar a sus presas (animales depredadores), mientras que otras consumen materia orgánica muerta (animales carroñeros).
+            
+            Acontinuación una tabla con animales carnívoros:
+
+            <div>
+                
+                <table class="tabla-her" border>
+                <tr>
+                    <th>
+                        ANIMAL
+                    </th>
+                    <th>
+                        HABITAD
+                    </th>
+                    <th>
+                        ALIMENTACIÓN
+                    </th>
+                    <th>
+                        TAMAÑO
+                    </th>
+                </tr>
+
+                <tr>
+                    <td>
+                        León🦁
+                    </td>
+                    <td>
+                        Sabana
+                    </td>
+                    <td>
+                        Cebras, Antílopes y Búfalos
+                    </td>
+                    <td>
+                        Grande
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        Tigre🐯
+                    </td>
+                    <td>
+                        Bosques
+                    </td>
+                    <td>
+                        Ciervos, Jabalíes y otros animales
+                    </td>
+                    <td>
+                        Grande
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        Oso Pardo🐻
+                    </td>
+                    <td>
+                        Bosques Y Montañas
+                    </td>
+                    <td>
+                        Peces, pequeños animales y otros alimentos
+                    </td>
+                    <td>
+                        Grande
+                    </td>
+                </tr>
+            </table>
+            
+            </div>
+
+
+        </p>
+    </div>
+
+    <footer>
+        <div class="div-foot">
+            Los Animales estan aqui para enriquecer nuestro ecosistema y son un regalo, por eso es nuestro deber cuidarlos y respetarlos.
+        </div>
+        <br>
+        <br>
+        <br>
+
+        <p>
+            © 2026 Taller, TODOS LOS DERECHOS RESERVADOS.
+        </p>
+    </footer>
+
+</body>
